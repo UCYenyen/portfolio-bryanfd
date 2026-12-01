@@ -7,7 +7,7 @@ import { getProjects } from "@/lib/projects";
 export const revalidate = 60;
 
 export default async function Home() {
-  const projects = (await getProjects()).slice(0, 7);
+  const projects = (await getProjects()).slice(0, 5);
   return (
     <main className="overflow-hidden flex flex-col gap-24">
       <StackingCards>

@@ -8,20 +8,6 @@ export default interface projectInterface {
 
 export const projects: projectInterface[] = [
   {
-    title: "GF FOOD PREDICTOR",
-    imageUrl: "/images/projects/gf-food-predictor.webp",
-    description: `GF Food Predictor is a fullstack machine learning web app that predicts what my girlfriend wants to eat, trained on her own eating history. Every meal is logged with its date, day of the week, whether it fell on a weekend, the meal type, her mood, and the budget, and that log becomes the training data for the model.
-
-Under the hood it is a supervised learning classification problem. The logged features are encoded and fed into a Random Forest classifier, which learns patterns such as which dishes she reaches for at lunch on a weekday when she is happy and on a tight budget, and returns the most likely food for a new situation. A random forest suited this data well because it handles a mix of categorical and numeric features, copes with a small and noisy personal dataset, and is far less prone to overfitting than a single decision tree.
-
-The app side is built with Next.js, Prisma, and PostgreSQL. It gives a clean food log where meals can be added, edited, and deleted, a tracked meals table, and a CSV export so the dataset can be pulled straight into the training pipeline. Keeping data collection, storage, and prediction in one product meant the model gets better simply by using the app every day.
-
-The project taught me the full loop of applied machine learning end to end: designing what data to collect, building the product that collects it, choosing and training a model that fits the data, and serving predictions back to a real user.
-
-Checkout the website -> https://gf-food-predictor.vercel.app/food-log`,
-    href: "gf-food-predictor",
-  },
-  {
     title: "CHATLY",
     imageUrl: "/images/projects/chatly/cover.webp",
     images: [
@@ -40,6 +26,47 @@ I also engineered the end-to-end RAG pipeline, from document chunking and vector
     href: "chatly",
   },
   {
+    title: "O-WEEK 2025",
+    imageUrl: "/images/projects/oweek-project.webp",
+    description: "O-WEEK 2025 is an exciting event organized for new students at Universitas Ciputra. Checkout the website -> https://oweek-2025-fix.vercel.app.",
+    href: "o-week-2025",
+  },
+  {
+    title: "BIBITZ",
+    imageUrl: "/images/projects/bibitz/cover.webp",
+    images: [
+      "/images/projects/bibitz/1.webp",
+      "/images/projects/bibitz/2.webp",
+      "/images/projects/bibitz/3.webp",
+      "/images/projects/bibitz/4.webp",
+      "/images/projects/bibitz/5.webp",
+    ],
+    description: `Bibitz is a survival game about food sustainability, built between August and September 2026 as a submission to HoloGame by HOLOGY 9.0.
+
+The game is about MBG (Makanan Bergizi Gratis), Kopdes (Koperasi Desa Merah Putih) and SPPG. The player is a farmer who explores a procedurally generated world to find seeds and rare materials, farms the land, and supplies the SPPG with nutritious meals for MBG before the village runs out of food.
+
+Under the hood the game is built on object-oriented programming, with A* pathfinding driving its characters.
+
+Checkout the website -> https://yendeveloper.itch.io/bibitz`,
+    href: "bibitz",
+  },
+  {
+    title: "ENTHUSIAST FOAM RUN 2026",
+    imageUrl: "/images/projects/enthusiastrun/cover.webp",
+    images: [
+      "/images/projects/enthusiastrun/1.webp",
+      "/images/projects/enthusiastrun/2.webp",
+      "/images/projects/enthusiastrun/3.webp",
+      "/images/projects/enthusiastrun/4.webp",
+    ],
+    description: `The registration and race pack collection website for Enthusiast Foam Run 2026, a marathon hosted by Universitas Ciputra, built through DEVO between December 2025 and May 2026.
+
+I built the online registration flow and the race pack collection system. The site handled 600+ runner registrations and 300+ visitors while keeping the experience smooth across mobile and desktop throughout the event. Built with Next.js.
+
+Checkout the website -> https://enthusiastrun.com`,
+    href: "enthusiastrun",
+  },
+  {
     title: "CASTRICITY",
     imageUrl: "/images/projects/castricity/cover.webp",
     images: [
@@ -56,6 +83,20 @@ The forecasting core uses Prophet and LightGBM for time-series prediction, while
 
 To keep every prediction transparent and auditable, the platform applies SHAP to explain which factors drive each forecast, so decisions built on the model can be traced back to the data.`,
     href: "castricity",
+  },
+  {
+    title: "GF FOOD PREDICTOR",
+    imageUrl: "/images/projects/gf-food-predictor.webp",
+    description: `GF Food Predictor is a fullstack machine learning web app that predicts what my girlfriend wants to eat, trained on her own eating history. Every meal is logged with its date, day of the week, whether it fell on a weekend, the meal type, her mood, and the budget, and that log becomes the training data for the model.
+
+Under the hood it is a supervised learning classification problem. The logged features are encoded and fed into a Random Forest classifier, which learns patterns such as which dishes she reaches for at lunch on a weekday when she is happy and on a tight budget, and returns the most likely food for a new situation. A random forest suited this data well because it handles a mix of categorical and numeric features, copes with a small and noisy personal dataset, and is far less prone to overfitting than a single decision tree.
+
+The app side is built with Next.js, Prisma, and PostgreSQL. It gives a clean food log where meals can be added, edited, and deleted, a tracked meals table, and a CSV export so the dataset can be pulled straight into the training pipeline. Keeping data collection, storage, and prediction in one product meant the model gets better simply by using the app every day.
+
+The project taught me the full loop of applied machine learning end to end: designing what data to collect, building the product that collects it, choosing and training a model that fits the data, and serving predictions back to a real user.
+
+Checkout the website -> https://gf-food-predictor.vercel.app/food-log`,
+    href: "gf-food-predictor",
   },
   {
     title: "EC PRESENT",
@@ -89,22 +130,6 @@ It is built with Next.js, TypeScript, Prisma and PostgreSQL, with Socket.IO powe
     href: "eternity",
   },
   {
-    title: "ENTHUSIAST FOAM RUN 2026",
-    imageUrl: "/images/projects/enthusiastrun/cover.webp",
-    images: [
-      "/images/projects/enthusiastrun/1.webp",
-      "/images/projects/enthusiastrun/2.webp",
-      "/images/projects/enthusiastrun/3.webp",
-      "/images/projects/enthusiastrun/4.webp",
-    ],
-    description: `The registration and race pack collection website for Enthusiast Foam Run 2026, a marathon hosted by Universitas Ciputra, built through DEVO between December 2025 and May 2026.
-
-I built the online registration flow and the race pack collection system. The site handled 600+ runner registrations and 300+ visitors while keeping the experience smooth across mobile and desktop throughout the event. Built with Next.js.
-
-Checkout the website -> https://enthusiastrun.com`,
-    href: "enthusiastrun",
-  },
-  {
     title: "RECTORCUP 2026",
     imageUrl: "/images/projects/rectorcup/cover.webp",
     images: [
@@ -133,31 +158,6 @@ I built an intuitive, user-friendly interface that handles participant profiles,
 
 Checkout the website -> https://nplc.vercel.app`,
     href: "nplc",
-  },
-  {
-    title: "O-WEEK 2025",
-    imageUrl: "/images/projects/oweek-project.webp",
-    description: "O-WEEK 2025 is an exciting event organized for new students at Universitas Ciputra. Checkout the website -> https://oweek-2025-fix.vercel.app.",
-    href: "o-week-2025",
-  },
-  {
-    title: "BIBITZ",
-    imageUrl: "/images/projects/bibitz/cover.webp",
-    images: [
-      "/images/projects/bibitz/1.webp",
-      "/images/projects/bibitz/2.webp",
-      "/images/projects/bibitz/3.webp",
-      "/images/projects/bibitz/4.webp",
-      "/images/projects/bibitz/5.webp",
-    ],
-    description: `Bibitz is a survival game about food sustainability, built between August and September 2026 as a submission to HoloGame by HOLOGY 9.0.
-
-The game is about MBG (Makanan Bergizi Gratis), Kopdes (Koperasi Desa Merah Putih) and SPPG. The player is a farmer who explores a procedurally generated world to find seeds and rare materials, farms the land, and supplies the SPPG with nutritious meals for MBG before the village runs out of food.
-
-Under the hood the game is built on object-oriented programming, with A* pathfinding driving its characters.
-
-Checkout the website -> https://yendeveloper.itch.io/bibitz`,
-    href: "bibitz",
   },
   {
     title: "THE LAST SPARK",
