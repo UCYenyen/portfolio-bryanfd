@@ -6,7 +6,7 @@ import ServicesSection from '@/components/pages/services/ServicesSection'
 
 export const metadata: Metadata = {
     title: 'Services',
-    description: 'Fullstack web development, app development and AI/ML development services by Bryan Fernando Dinata.',
+    description: 'Fullstack web development, app development, AI/ML development, and game development services by Bryan Fernando Dinata.',
     alternates: { canonical: '/services' },
 }
 
