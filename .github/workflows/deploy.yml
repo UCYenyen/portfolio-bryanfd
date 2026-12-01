@@ -66,7 +66,7 @@ jobs:
             retry sh -c 'echo "${{ secrets.GHCR_PAT }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin'
 
             # 3. Pull image terbaru dan restart
-            retry git pull origin main
+            git pull origin main || echo "Skipping git pull (check .git ownership on VPS)"
             retry docker compose pull
             docker compose up -d
 
